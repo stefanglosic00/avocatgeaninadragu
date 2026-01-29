@@ -1,0 +1,14 @@
+[build]
+  # No build command needed for static HTML
+  command = ""
+  # Publish the root directory
+  publish = "."
+
+[build.environment]
+  # No specific environment variables needed
+
+# Redirect rules for SPA (single page application)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
